@@ -10,7 +10,7 @@
 
 ### 📊 Marketing Performance & KPI Analysis (Insurance, Kenya)
 End-to-end analysis of customer acquisition, conversion, churn and return on ad spend for a simulated medium-size Kenyan insurer: 12 months, 5 channels, KES 40.9M in ad spend.
-- 🔗 *[Marketing-performance-kpi-ananlysis](https://github.com/Statwriter22/Marketing-performance-kpi-ananlysis
+- 🔗 *[Marketing-performance-kpi-ananlysis](https://github.com/Statwriter22/Marketing-performance-kpi-analysis)
 
 ### 📉 Telecom Customer Churn Analysis
 Analysis of why telecom customers leave and which factors point to churn, with a full written report.
