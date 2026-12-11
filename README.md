@@ -1,13 +1,47 @@
-👋 Hello there! I'm Daivin Nganga Njoroge, a graduate with a BSc in Statistics from Jomo Kenyatta University of Agriculture and Technology 🎓. Passionate about transforming raw data into actionable insights, I'm on a journey to become a skilled Data Scientist 📊.
+# 👋 Hello, I'm Daivin Nganga Njoroge
 
-🌟 My GitHub is where I showcase my projects, experiments, and contributions to the world of data science. From predictive modeling to data visualization, I'm constantly honing my skills and exploring new techniques to extract meaningful information from data 🚀.
+**Statistician | Data & Business Analyst | Nairobi, Kenya** 📍
 
-🔍 Curious by nature, I love diving deep into datasets to uncover patterns and trends. Whether it's exploring the latest machine learning algorithms or diving into the nuances of statistical analysis, I'm always eager to expand my knowledge and expertise.
+ I turn raw data into decisions people can act on, using SQL, Python, Excel and Power BI.
 
-💼 Currently seeking opportunities to apply my statistical background and burgeoning data science skills in real-world projects. If you're interested in collaboration or have a project idea in mind, feel free to reach out! Let's harness the power of data together to drive informed decision-making and innovation 🌐.
-How to reach me: 📧 Email: [daivinnganga88@gmail.com](mailto:daivinnganga88@gmail.com)
+---
 
-🐦 Twitter: [daivin_nganga](https://twitter.com/daivin_nganga)
+## 🚀 Featured Projects
 
-💼 LinkedIn: [daivin-nganga-247512261](https://www.linkedin.com/in/daivin-nganga-247512261)
- 
+### 📊 Marketing Performance & KPI Analysis (Insurance, Kenya)
+End-to-end analysis of customer acquisition, conversion, churn and return on ad spend for a simulated medium-size Kenyan insurer: 12 months, 5 channels, KES 40.9M in ad spend.
+- 🔗 *[Marketing-performance-kpi-ananlysis](https://github.com/Statwriter22/Marketing-performance-kpi-ananlysis
+
+### 📉 Telecom Customer Churn Analysis
+Analysis of why telecom customers leave and which factors point to churn, with a full written report.
+- 🔗 [Telecom-churn-analysis](https://github.com/Statwriter22/Telecom-churn-analysis)
+
+---
+
+## 🔭 Currently Working On
+- Building Python and MySQL proficiency in Jupyter Notebooks through hands-on practice on public datasets.
+- Packaging my projects as polished reports and repositories
+
+---
+
+## 🛠️ Tech Stack
+
+| Area | Tools |
+|---|---|
+| **Languages** | Python, R, SQL (MySQL) |
+| **Analysis** | pandas, EDA, data cleaning, statistical analysis, machine learning basics |
+| **Visualization** | Power BI, Excel, Matplotlib, Seaborn, IBM Cognos |
+| **Process mapping** | Lucidchart |
+| **Workflow** | Jupyter, Git, GitHub |
+
+---
+
+## 💼 Open to Opportunities
+I'm looking for data and business analyst roles, and I'm open to freelance work in marketing analytics, KPI reporting and churn analysis. If you have a project in mind, let's talk.
+
+📧 **Email:** daivinnganga88@gmail.com
+🐦 **Twitter:** [daivin_nganga](https://twitter.com/daivin_nganga)
+💼 **LinkedIn:** [daivin-nganga-247512261](https://www.linkedin.com/in/daivin-nganga-247512261)
+
+---
+*Note: the Marketing KPI project uses simulated data to demonstrate method, not real company results.*
